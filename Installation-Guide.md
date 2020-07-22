@@ -15,4 +15,4 @@ start inferno-tic
 
 Note: Please note that all Inferno Collection resources are stored in the "[inferno collection]" folder, and as you add more Inferno Collection resources, you can just merge the new resources with the old ones.
 
-If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/Ladders/wiki), [create a new issue](https://github.com/inferno-collection/Ladders/issues/new/choose), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
+If you have any troubles, suggestions, feedback, etc, please [check the Wiki](https://github.com/inferno-collection/TIC/wiki), [create a new issue](https://github.com/inferno-collection/TIC/issues/new/choose), and/or [contact us on Discord](https://discord.gg/5GZ3Jzt).
